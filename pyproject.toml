@@ -6,9 +6,9 @@ readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12"
 dependencies = [
-    "openai==3.72.0",
+    "openai==3.76.1",
     "python-dotenv==1.2.4",
-    "typer==0.29.4",
+    "typer==0.29.5",
     "rich==15.0.0",
     "langfuse==4.18.0",
     "pydantic==2.14.1",
@@ -22,7 +22,7 @@ dev = [
     "pydantic[mypy]==2.14.1",
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
 ]
 
 [project.scripts]
